@@ -1,8 +1,9 @@
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
-    int num;
-    cin>>num;
-    cout<<"NO: "<<num<<endl;
-
+    int val;
+    cin>>val;
+    int dig=val%10;
+    cout<<"Last digit is: "<<dig<<endl;
+    
 }
