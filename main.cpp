@@ -4,6 +4,6 @@ int main(){
     int val;
     cin>>val;
     int dig=val%10;
-    cout<<"Last digit is: "<<dig<<endl;
-    
+    int dig1=val/10;
+    cout<<"sum is: "<<dig+dig1<<endl;    
 }
