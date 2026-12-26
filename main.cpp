@@ -1,11 +1,14 @@
-#include<bits/stdc++.h>
+#include <iostream>
 using namespace std;
-int main(){
-    for(int i=1;i<=10;i++){
-        cout<<"These are the Elements :";
-        for(int j=1;j<=10;j++){
-            cout<<j<<" ";
+int main() {
+    int rows = 5;
+
+    for (int i = 1; i <= rows; i++) {
+        for (int j = 1; j <= i; j++) {
+            cout << "* ";
         }
-        cout<<endl;
+        cout << endl;
     }
+
+    return 0;
 }
